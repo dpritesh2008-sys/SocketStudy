@@ -1,6 +1,6 @@
 # Ex.No:1a  			Study of Socket Programming
 ## Name : Ritesh DP
-## reg. No. : 212225040339
+## Reg. No. : 212225040339
 ## Aim: 
 To perform a study on Socket Programming
 ## Introduction:
